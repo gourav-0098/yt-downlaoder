@@ -1,0 +1,71 @@
+.commentsSection {
+    margin-top: 24px;
+    padding: 24px;
+    border-radius: 16px;
+    background: rgba(30, 30, 30, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.commentsHeader {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+}
+
+.commentItem {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.avatar {
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.commentContent {
+    flex: 1;
+}
+
+.authorRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.authorName {
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--text-primary);
+}
+
+.publishedTime {
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.commentText {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text-primary);
+    white-space: pre-wrap;
+    margin-bottom: 8px;
+}
+
+.likesRow {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.loading {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    color: var(--text-secondary);
+}

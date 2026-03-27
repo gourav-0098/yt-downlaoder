@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment Variables (Private)
+.env
+.env.local
+.env.*
+backend/.env
+frontend/.env
+
+# Build outputs
+frontend/.next/
+frontend/out/
+backend/downloads/
+
+# Logs
+*.log
+backend/server.log
+backend/server_err.log
+
+# Debug/Temp files
+backend/debug_*.json
+backend/debug_*.html
+backend/debug_*.js
+backend/test_*.js
+backend/test_*.txt
+backend/info_keys.json
+
+# Binaries
+# yt-dlp.exe
+
+# OS files
+.DS_Store
+Thumbs.db

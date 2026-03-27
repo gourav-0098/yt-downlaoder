@@ -1,0 +1,50 @@
+.searchContainer {
+    margin-bottom: 24px;
+    width: 100%;
+}
+
+.searchForm {
+    display: flex;
+    align-items: center;
+    border-radius: 24px;
+    padding: 12px 20px;
+    gap: 12px;
+    transition: var(--transition-fast);
+}
+
+.searchForm:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(255, 75, 114, 0.2);
+}
+
+.searchIcon {
+    color: var(--text-secondary);
+}
+
+.searchInput {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-primary);
+    font-size: 16px;
+}
+
+.searchInput::placeholder {
+    color: var(--text-secondary);
+}
+
+.spinner {
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--surface-border);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
